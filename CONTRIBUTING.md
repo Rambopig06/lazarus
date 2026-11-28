@@ -11,6 +11,7 @@ npm install
 npm run dev        # web app on http://localhost:5173
 npm test           # all tests (unit + property + offline integration)
 npm run build      # typecheck + production build
+npm run build:pages  # build for GitHub Pages (served from /lazarus/)
 ```
 
 ## Test strategy

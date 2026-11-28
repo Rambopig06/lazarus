@@ -2,6 +2,8 @@
 
 > Old code doesn't die. The world moves on without it.
 
+**Try it live: https://rambopig06.github.io/lazarus/** (no install, no account)
+
 You find the perfect repo — the paper's reference implementation, the scraper that does exactly what you
 need, the library your old project depended on. Last commit: 2015. You run `pip install -r requirements.txt`
 and today's packages pour in: `ImportError: cannot import name 'cached_property' from 'werkzeug'`.
