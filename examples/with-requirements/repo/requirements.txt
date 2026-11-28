@@ -1,0 +1,4 @@
+# A small Flask app that stopped getting commits in 2018
+Flask==0.12.2
+requests>=2.18
+python-dateutil

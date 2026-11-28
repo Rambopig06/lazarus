@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Spec sync",
+      "trigger": "PostFileSave",
+      "matcher": "(src/lib/|mcp/).*",
+      "action": {
+        "type": "agent",
+        "prompt": "A file in src/lib/ or mcp/ was just saved. Read .kiro/specs/time-travel-resurrection/requirements.md and tasks.md, then check whether the saved change contradicts any requirement or breaks any task's acceptance criteria. If it does, name the requirement or task ID and explain the conflict. If everything aligns, say nothing."
+      }
+    }
+  ]
+}

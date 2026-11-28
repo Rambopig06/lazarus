@@ -1,0 +1,24 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Test on save – run",
+      "trigger": "PostFileSave",
+      "matcher": "src/lib/.*\\.ts$",
+      "action": {
+        "type": "command",
+        "command": "npx vitest run --changed 2>&1",
+        "timeout": 120
+      }
+    },
+    {
+      "name": "Test on save – explain",
+      "trigger": "PostFileSave",
+      "matcher": "src/lib/.*\\.ts$",
+      "action": {
+        "type": "agent",
+        "prompt": "The vitest output above is from running the changed tests. If all tests passed, say nothing. If any failed, quote the failing assertion, explain why it failed, and propose the smallest code change that would fix it."
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vercel/
+.env*
+.DS_Store
+
+# contest planning docs kept local
+기획서.md
+.backup/
