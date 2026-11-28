@@ -7,3 +7,8 @@ dist/
 # contest planning docs kept local
 기획서.md
 .backup/
+
+# demo video assets kept local
+*.mp4
+*.srt
+유튜브_업로드.md
